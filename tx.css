@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf0f7;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* ENTETE */
+.entete {
+    text-align: center;
+    margin: 20px auto 30px;
+}
+
+.logo {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+
+/* TITRE INSI */
+.entete h1 {
+    color: #0756a3;
+    font-size: 32px;
+    margin: 15px auto;
+    padding: 15px;
+    border: 3px solid #0756a3;
+    border-radius: 10px;
+    display: inline-block;
+    min-width: 180px;
+    background: #f0f7ff;
+}
+
+.entete p {
+    font-size: 16px;
+    color: #001b3a;
+    margin: 10px 0;
+}
+
+.entete h2 {
+    color: #0756a3;
+    margin-top: 25px;
+}
+
+/* TITRES */
+h2 {
+    color: #0756a3;
+}
+
+h3 {
+    color: #0756a3;
+    margin: 20px 0 15px;
+    border-bottom: 2px solid #0756a3;
+    padding-bottom: 8px;
+}
+
+/* LABELS */
+label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+}
+
+/* CHAMPS */
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #0756a3;
+    box-shadow: 0 0 5px rgba(7,86,163,0.3);
+}
+
+/* BOUTON */
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background: #1696a2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #003d78;
+}
+
+/* MESSAGE */
+#message {
+    text-align: center;
+    margin-top: 20px;
+    color: green;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #777;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+
+    .entete h1 {
+        font-size: 26px;
+    }
+}
+.container {
+    position: relative;
+}
+
+header {
+    text-align: left;
+    position: static;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.logo {
+    position: static;
+    display: block;
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin: 0 0 15px 0;
+}

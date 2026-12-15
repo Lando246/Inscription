@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription INSI</title>
+    <link rel="stylesheet" href="tx.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <img src="image/logo-insi.jpg" alt="logo-insi" class="logo">
+            <h1>INSI</h1>
+            <p>Institut National Supérieur d'Informatique</p>
+            <h2>Formulaire d'inscription</h2>
+        </header>
+
+        <form 
+        name="inscription-insi"
+        method="POST"
+        data-netlify="true"
+        >
+
+            <h3>Informations personnelles</h3>
+
+            <label>Nom :</label>
+<input
+    type="text"
+    id="nom"
+    placeholder="Votre nom"
+    oninput="this.value = this.value.toUpperCase()"
+>
+
+<label>Prénom :</label>
+<input
+    type="text"
+    id="prenom"
+    placeholder="Votre prénom"
+    oninput="this.value = this.value.charAt(0).toUpperCase() + this.value.slice(1).toLowerCase()"
+>
+
+            <label>Date de naissance :</label>
+            <input type="date" id="dateNaissance" required>
+
+            
+            <label>Sexe</label>
+            <select id="Sexe" required>
+                <option>Male</option>
+                 <option>Female</option>
+            </select>
+
+            <label>Adresse :</label>
+            <input type="text" id="adresse" placeholder="Votre adresse" required>
+
+             <div class="form-group">email</label>
+                            <input type="email" id="email-passager" placeholder="Entrer votre E-mail">
+                        </div>
+
+
+            <label>Téléphone :</label>
+            <input type="tel" id="telephone" placeholder="+261"
+            oninput="
+        let n = this.value.replace(/\D/g, '').slice(0,10);
+        this.value = n.replace(/^(\d{3})(\d{0,2})(\d{0,3})(\d{0,2}).*/, 
+        (_, a,b,c,d) => [a,b,c,d].filter(Boolean).join(' '));
+    "
+    required
+    >
+
+
+            <h3>Informations académiques</h3>
+
+            <label>Filière :</label>
+            <select id="filiere" required>
+                <option value=""hidden>choisix ton filiere</option>
+                <option>Génie logiciel</option>
+                <option>Base de données</option>
+                <option>Réseaux et systèmes de base de donne</option>
+            </select>
+
+            <label>Niveau d'études :</label>
+            <select id="niveau" required>
+                <option value=""selected disabled hidden>Choisir le niveau</option>
+                <option>L1</option>
+                <option>L2</option>
+                <option>M1</option>
+            </select>
+
+            <button type="submit">Envoyer l'inscription</button>
+
+        </form>
+
+        <p id="message"></p>
+
+        <footer>
+            <p>© 2027 INSI - Tous droits réservés</p>
+        </footer>
+
+    </div>
+<body>
+
+</body>
+    <script src="script.js"></script>
+
+
+</body>
+</html>
